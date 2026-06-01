@@ -52,3 +52,14 @@ Acesse o dashboard no seu navegador em `http://localhost:8501`.
 1. **🗺️ Otimização de Malha:** Mapa interativo Leaflet (Folium) mostrando a relação entre Demanda (HeatMap), Clientes atendidos e as Rotas Ótimas ligadas aos CDs abertos. Traz o Custo Logístico Total minimizado.
 2. **📈 Análise de Vendas & Margem:** KPIs Globais de Receita, Lucro, Margem Percentual e volume de notas emitidas, aliados a gráficos de evolução temporal.
 3. **⚖️ Fluxo de Caixa (DRE):** Gráfico Waterfall (Cascata) clássico de finanças demonstrando visualmente o caminho da Receita Bruta até o Lucro Operacional, e uma matriz detalhada por Fornecedor.
+
+<img width="1919" height="913" alt="image" src="https://github.com/user-attachments/assets/6a71c9a8-64fc-40c8-b8f7-d90239a1ae49" />
+<img width="1909" height="916" alt="image" src="https://github.com/user-attachments/assets/d9f560e7-08c4-4a6e-b57d-fc06f0ff2e59" />
+<img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/01fbc98e-4800-41ca-b3f0-b9f4ee12428e" />
+<img width="1919" height="924" alt="image" src="https://github.com/user-attachments/assets/573fbd6f-7f47-4ebb-b8b5-5b31f256c5d9" />
+<img width="1919" height="922" alt="image" src="https://github.com/user-attachments/assets/bc18cf22-71d8-4987-bac3-1e65dd9439f4" />
+
+
+
+
+
